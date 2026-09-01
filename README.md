@@ -1,27 +1,75 @@
-## Olá, eu sou o Thiago José 👋
+# Olá, eu sou o Thiago José 👋
 
-👋 Sobre mim
-Olá! Sou um entusiasta da tecnologia e da programação, sempre buscando aprender e evoluir. Atualmente, estou aprimorando minhas habilidades para atuar profissionalmente na área da programação.
+🎓 Estudante de Engenharia de Computação na Universidade de Brasília (UnB).
 
-📍 Morando em Brasília
+💻 Atualmente atuo com desenvolvimento de software em sistemas corporativos, trabalhando tanto com backend quanto frontend.
 
-🛠️ Tecnologias e habilidades
-  💻 Linguagens: Java, C++, Python, JavaScript
-  🎨 Front-end: HTML, CSS
-  🗄️ Banco de Dados: MySQL
-  🤖 Hardware: Programação de Arduino
+Tenho maior interesse em desenvolvimento Backend e Full Stack, especialmente no ecossistema Java/Spring.
 
-Além do conhecimento técnico, sou uma pessoa comunicativa e gosto de trabalhar em equipe, trocando ideias e desenvolvendo soluções criativas.
+## 🚀 Tecnologias que utilizo
 
-🌱 O que estou fazendo agora?
-  🔹 Buscando um estágio na área de programação
-  🔹 Desenvolvendo um site para servir de portfolio
-  🔹 Aprimorando minhas habilidades e explorando novas tecnologias
+### Backend
+- Java
+- Groovy
+- Spring / Spring Boot
+- APIs REST
+- GraphQL
+- Maven
 
-# 📫 Onde me encontrar?  
-🔗 [LinkedIn](https://www.linkedin.com/in/thiago-jose-tj/)  
-📸 [Instagram](https://www.instagram.com/thiago_tj18/)  
-✉️ [E-mail](mailto:thiago18122003@gmail.com)  
-<!--🖥️ [Portfólio](https://www.seusite.com)   futuramente colocar   -->
+### Frontend
+- React
+- JavaScript / JSX
+- Vite
+- Material UI
+- React Query
+- React Router
 
-Vamos trocar uma ideia? Sempre aberto a novos desafios e conexões! 🚀
+### Banco de Dados
+- Oracle SQL
+- SQL
+- MySQL
+
+### DevOps e ferramentas
+- Git
+- GitLab
+- CI/CD
+- Jenkins
+- OKD / OpenShift
+
+### Outros conhecimentos
+- Keycloak / JWT
+- Programação Orientada a Objetos
+- Python
+- C / C++
+
+## 💼 Experiência atual
+
+Atuo no desenvolvimento e manutenção de sistemas corporativos, participando de atividades como:
+
+- Desenvolvimento de novas funcionalidades
+- Manutenção e correção de bugs
+- Desenvolvimento de APIs REST
+- Integração entre frontend e backend
+- Implementação de regras de negócio
+- Consultas e análise de dados com Oracle SQL
+- Controle de acesso e permissões
+- Versionamento com Git/GitLab
+- Merge Requests e resolução de conflitos
+- Processos de CI/CD e implantação de aplicações
+
+## 🌱 Atualmente estudando
+
+- Arquitetura de software
+- Testes automatizados com JUnit
+- Docker
+- Microsserviços
+- Clean Code e SOLID
+- Boas práticas no desenvolvimento de APIs
+
+## 🎯 Objetivo
+
+Continuar evoluindo como desenvolvedor de software, com foco em Backend Java e desenvolvimento Full Stack, participando de projetos reais e aprofundando meus conhecimentos em arquitetura, APIs, bancos de dados e DevOps.
+
+## 📫 Contato
+
+- [LinkedIn](https://www.linkedin.com/in/thiago-jose-tj/)
