@@ -1,75 +1,27 @@
-# Olá, eu sou o Thiago José 👋
+# Thiago José Ribeiro de Queiroz
 
-🎓 Estudante de Engenharia de Computação na Universidade de Brasília (UnB).
+Estagiário de Desenvolvimento de Software e estudante de Engenharia de Computação na Universidade de Brasília (UnB).
+Busco vaga de **Desenvolvedor Júnior Backend (Java/Spring) ou Full Stack**, em Brasília ou remoto.
 
-💻 Atualmente atuo com desenvolvimento de software em sistemas corporativos, trabalhando tanto com backend quanto frontend.
+## Projetos
 
-Tenho maior interesse em desenvolvimento Backend e Full Stack, especialmente no ecossistema Java/Spring.
+| Projeto | O que é | Stack | Estado |
+|---|---|---|---|
+| [Planejador de Carteira](https://github.com/thiagojosetj/pagina-investimentos) | Simulador que distribui um aporte entre as metas de alocação, com cálculo em centavos inteiros | Java 21, Spring Boot, PostgreSQL, Flyway, React, TypeScript | Simulador funcional (execução local); persistência de carteiras em construção |
+| [shared-calendar](https://github.com/thiagojosetj/shared-calendar) | Agenda compartilhada para grupos | Java 21, Spring Boot, Spring Security, PostgreSQL, React, TypeScript | Fundação concluída; funcionalidades em desenvolvimento |
 
-## 🚀 Tecnologias que utilizo
+## Demonstrado em projetos públicos
 
-### Backend
-- Java
-- Groovy
-- Spring / Spring Boot
-- APIs REST
-- GraphQL
-- Maven
+Java 21 · Spring Boot · Spring Security · APIs REST · OpenAPI · PostgreSQL · Flyway · JUnit · Testcontainers · React · TypeScript · Vite · Vitest · Docker Compose · GitHub Actions · Python · FastAPI
 
-### Frontend
-- React
-- JavaScript / JSX
-- Vite
-- Material UI
-- React Query
-- React Router
+## No estágio
 
-### Banco de Dados
-- Oracle SQL
-- SQL
-- MySQL
+Desenvolvimento e manutenção de sistemas corporativos com Java, Groovy, Spring Boot, APIs REST, Oracle SQL, React, Git/GitLab e CI/CD.
 
-### DevOps e ferramentas
-- Git
-- GitLab
-- CI/CD
-- Jenkins
-- OKD / OpenShift
+## Estudando agora
 
-### Outros conhecimentos
-- Keycloak / JWT
-- Programação Orientada a Objetos
-- Python
-- C / C++
+Arquitetura de software · Clean Code e SOLID · Microsserviços
 
-## 💼 Experiência atual
+## Contato
 
-Atuo no desenvolvimento e manutenção de sistemas corporativos, participando de atividades como:
-
-- Desenvolvimento de novas funcionalidades
-- Manutenção e correção de bugs
-- Desenvolvimento de APIs REST
-- Integração entre frontend e backend
-- Implementação de regras de negócio
-- Consultas e análise de dados com Oracle SQL
-- Controle de acesso e permissões
-- Versionamento com Git/GitLab
-- Merge Requests e resolução de conflitos
-- Processos de CI/CD e implantação de aplicações
-
-## 🌱 Atualmente estudando
-
-- Arquitetura de software
-- Testes automatizados com JUnit
-- Docker
-- Microsserviços
-- Clean Code e SOLID
-- Boas práticas no desenvolvimento de APIs
-
-## 🎯 Objetivo
-
-Continuar evoluindo como desenvolvedor de software, com foco em Backend Java e desenvolvimento Full Stack, participando de projetos reais e aprofundando meus conhecimentos em arquitetura, APIs, bancos de dados e DevOps.
-
-## 📫 Contato
-
-- [LinkedIn](https://www.linkedin.com/in/thiago-jose-tj/)
+[LinkedIn](https://www.linkedin.com/in/thiago-jose-tj/)
