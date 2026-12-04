@@ -1,32 +1,57 @@
+<div align="center">
+
 # Thiago José Ribeiro de Queiroz
 
-Estagiário de desenvolvimento de software e estudante de Engenharia de Computação na Universidade de Brasília (UnB), com conclusão prevista para junho de 2028.
+**Desenvolvimento back-end · Java, Spring Boot e PostgreSQL**
 
-Busco a primeira vaga de **Desenvolvedor Júnior Backend (Java/Spring) ou Full Stack**, em Brasília ou remoto.
+Estagiário de desenvolvimento de software no TST e estudante de Engenharia de Computação na UnB.
 
-## Projetos
+Busco uma vaga júnior em back-end Java/Spring ou full stack, em Brasília ou remoto.
 
-| Projeto | O que é | Stack | Estado |
-|---|---|---|---|
-| [**Planejador de Carteira**](https://github.com/thiagojosetj/pagina-investimentos) | Plataforma full stack que simula a distribuição de um aporte entre metas de alocação | Java 21, Spring Boot, Spring Security, PostgreSQL, Flyway, React, TypeScript | Simulador e carteiras salvas funcionando; [demo pública](https://pagina-investimentos-demo.onrender.com) |
-| [**FlowGym**](https://github.com/thiagojosetj/flowgym) | Aplicativo Android offline-first para registrar treinos de musculação, sem conta e sem internet | Java, Android, SQLite | Ciclo completo de treino funcionando; em desenvolvimento ativo |
-| [**shared-calendar**](https://github.com/thiagojosetj/shared-calendar) | Agenda compartilhada para grupos | Java 21, Spring Boot, Spring Security, PostgreSQL, React | Fundação e 7 decisões de arquitetura registradas; parado desde setembro |
-| [**Goat Project**](https://thiagojosetj.github.io/Goat-Project-Pages/) | Dashboard da rede Bitcoin e estimador de taxas, projeto final em equipe | Python, Streamlit | Concluído |
+[Projetos em destaque](#projetos-em-destaque) · [LinkedIn](https://www.linkedin.com/in/thiago-jose-tj/)
 
-## O que esses repositórios provam
+</div>
 
-**Planejador de Carteira.** Dinheiro em centavos inteiros, nunca ponto flutuante, com rateio pelo método dos maiores restos e desempate determinístico — a soma fecha exata por construção, não por sorte. Erros saem em `application/problem+json` com um código estável, para o cliente decidir pelo código e não pelo texto da mensagem. Edição concorrente protegida por versionamento otimista, com HTTP 409 em caso de conflito. O Flyway é o dono do schema e o Hibernate apenas valida.
+## Projetos em destaque
 
-São **134 métodos de teste no backend** e **80 no frontend**, incluindo integração contra um PostgreSQL real via Testcontainers. A CI roda no GitHub Actions em três jobs, com as actions fixadas por SHA e Dependabot para Maven, npm e Actions.
+### 01 · Planejador de Carteira
 
-A demo pública é um recorte: visão geral e simulador com dados sintéticos, **sem login e sem persistência**. Ela roda em hospedagem gratuita, então o primeiro acesso leva cerca de 30 segundos para o servidor acordar.
+**Java 21 · Spring Boot · PostgreSQL · React · TypeScript**
 
-**FlowGym.** 174 arquivos Java e **196 métodos de teste**. Cada série confirmada vai para o banco na hora: o treino em andamento sobrevive à rotação de tela e à morte do processo. A reordenação de exercícios funciona por arrastar e soltar e também por menu, para ser operável pelo TalkBack.
+Simulador que distribui um aporte entre classes de ativos conforme as metas da carteira. O back-end calcula em centavos inteiros para que a soma feche exatamente com o valor informado. As carteiras salvas têm proteção contra edições concorrentes. Um teste de integração com PostgreSQL verifica que repetir a mesma compra não a registra duas vezes.
 
-## No estágio
+[Repositório](https://github.com/thiagojosetj/pagina-investimentos) · [Demo com dados fictícios](https://pagina-investimentos-demo.onrender.com/) · [Teste de integração](https://github.com/thiagojosetj/pagina-investimentos/blob/ca160605171b9ad02e9b2c0919ff51ff3c413ac7/backend/src/test/java/io/github/thiagojosetj/portfolio/holdings/application/PortfolioHoldingsServiceIntegrationTest.java#L340-L371)
 
-Manutenção e evolução de sistemas corporativos: Java e Groovy sobre Spring Boot, APIs REST e GraphQL, front-end em React, investigação de dados em Oracle com SQL e DBeaver, e o dia a dia de Git/GitLab, Maven e CI/CD.
+[![Tela do simulador de aportes com o resultado de um aporte de R$ 500 distribuído entre classes de ativos](https://raw.githubusercontent.com/thiagojosetj/pagina-investimentos/main/docs/images/simulador-aportes.png)](https://github.com/thiagojosetj/pagina-investimentos#planejador-de-carteira)
 
-## Contato
+*A demo não exige conta e não salva carteiras.*
 
-[LinkedIn](https://www.linkedin.com/in/thiago-jose-tj/) · Brasília, DF
+### 02 · FlowGym
+
+**Java · Android · Room / SQLite**
+
+App de musculação que funciona sem conta e sem internet. Cada série confirmada é salva na hora para que o treino possa ser retomado mesmo se o Android encerrar o app. A ordenação de exercícios também funciona por menu, sem depender de arrastar.
+
+[Repositório](https://github.com/thiagojosetj/flowgym)
+
+### 03 · DevAgent
+
+**Python · FastAPI · React · SQLite · Ollama**
+
+Protótipo de agente de desenvolvimento local para Windows. Em ações que exigem aprovação, a execução pausa e grava o estado em SQLite para retomar depois da decisão, com nova validação. Feito para experimentação em projetos pessoais.
+
+[Repositório](https://github.com/thiagojosetj/devagent)
+
+## Experiência e tecnologias
+
+No TST, atuo na manutenção e evolução de sistemas, com Java e Groovy no back-end, React na interface, consultas SQL em Oracle e revisão de mudanças no GitLab.
+
+- **Back-end e dados:** Java, Spring Boot, Python, C,  APIs REST, PostgreSQL, Oracle e Flyway.
+- **Testes e ferramentas:** JUnit, Testcontainers, Maven, Git, GitHub Actions e GitLab.
+- **Interfaces:** React e TypeScript na web; Java no Android.
+
+> **English:** I’m a software development intern at Brazil’s Superior Labor Court (TST) and a Computer Engineering student at the University of Brasília (UnB). At TST, I help maintain and improve internal applications, working with Java and Groovy on the back end, React on the front end, and Oracle SQL.
+>
+> In my personal projects, I build REST APIs and full-stack applications with Java, Spring Boot, PostgreSQL, and React/TypeScript. I’m especially interested in keeping data consistent when requests overlap or are retried. In my Portfolio Planner, for example, I use Testcontainers to verify against a real PostgreSQL instance that retrying a purchase doesn’t create a duplicate record.
+>
+> I’m open to junior Java back-end and full-stack roles in Brasília or remotely.
